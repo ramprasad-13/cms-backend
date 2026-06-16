@@ -1,0 +1,8 @@
+# Your base Atlas cluster URL for generating dynamic tenant connections
+MONGODB_URI_BASE=mongodb+srv://ram:ram@cluster0.fib1n4d.mongodb.net
+
+# The specific database for your central system (where users are stored)
+MASTER_MONGODB_URI=mongodb+srv://ram:ram@cluster0.fib1n4d.mongodb.net/master_system_db
+
+JWT_SECRET=your_super_secret_jwt_string_here
+PORT=5000
